@@ -96,8 +96,10 @@ The main goal of the project is to promote preventive healthcare and encourage h
 
 The system uses a basic wellness scoring algorithm:
 
+```text
 Wellness Score =
 (Mood Score + Sleep Score + Exercise Score - Stress Score)
+```
 
 ---
 

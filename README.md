@@ -96,16 +96,20 @@ The main goal of the project is to promote preventive healthcare and encourage h
 
 The system uses a basic wellness scoring algorithm:
 
-```text
 Wellness Score =
 (Mood Score + Sleep Score + Exercise Score - Stress Score)
 
-The score is normalized between 0–100 and users are classified into:
+---
+
+# The score is normalized between 0–100 and users are classified into:
+
 Low Risk
 Medium Risk
 High Risk
 
-📂 Project Structure
+---
+
+# 📂 Project Structure
 AI-Wellness-Assessment-System/
 │
 ├── wellness-frontend/
@@ -121,7 +125,9 @@ AI-Wellness-Assessment-System/
 ├── .gitignore
 └── README.md
 
-▶️ Installation & Setup
+---
+
+# ▶️ Installation & Setup
 Clone Repository
 git clone https://github.com/your-username/AI-Wellness-Assessment-System.git
 
@@ -141,14 +147,18 @@ uvicorn main:app --reload
 Backend runs on:
 http://127.0.0.1:8000
 
-🎯 Objectives
+---
+
+# 🎯 Objectives
 Promote preventive healthcare
 Track physical and mental wellness together
 Provide personalized wellness recommendations
 Increase health awareness among users
 Create a simple and accessible health monitoring platform
 
-🔮 Future Scope
+---
+
+# 🔮 Future Scope
 Integration with wearable devices
 Real-time analytics
 Advanced Machine Learning models
@@ -156,13 +166,19 @@ Cloud database integration
 Doctor consultation support
 Mobile application deployment
 
-📚 References
+---
+
+# 📚 References
 WHO Wellness Guidelines
 IEEE Research Papers on AI Healthcare
 OpenAI Documentation
 React Documentation
 Python Documentation
 
-📌 Conclusion
+---
+
+# 📌 Conclusion
 
 The AI Wellness Assessment System provides an integrated and intelligent approach for monitoring overall wellness by combining physical and mental health analysis into a single platform. The system encourages healthier lifestyle habits through continuous monitoring, AI-based insights, and personalized recommendations.
+
+---

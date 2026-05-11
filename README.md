@@ -110,6 +110,8 @@ High Risk
 ---
 
 # 📂 Project Structure
+
+```text
 AI-Wellness-Assessment-System/
 │
 ├── wellness-frontend/
@@ -124,6 +126,7 @@ AI-Wellness-Assessment-System/
 │
 ├── .gitignore
 └── README.md
+```
 
 ---
 

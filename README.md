@@ -103,10 +103,11 @@ Wellness Score =
 
 # The score is normalized between 0–100 and users are classified into:
 
+```text
 Low Risk
 Medium Risk
 High Risk
-
+```
 ---
 
 # 📂 Project Structure
@@ -127,10 +128,11 @@ AI-Wellness-Assessment-System/
 ├── .gitignore
 └── README.md
 ```
-
 ---
 
 # ▶️ Installation & Setup
+
+```text
 Clone Repository
 git clone https://github.com/your-username/AI-Wellness-Assessment-System.git
 
@@ -150,34 +152,41 @@ uvicorn main:app --reload
 Backend runs on:
 http://127.0.0.1:8000
 
+```
 ---
 
 # 🎯 Objectives
-Promote preventive healthcare
-Track physical and mental wellness together
-Provide personalized wellness recommendations
-Increase health awareness among users
-Create a simple and accessible health monitoring platform
-
+```text
+- Promote preventive healthcare
+- Track physical and mental wellness together
+- Provide personalized wellness recommendations
+- Increase health awareness among users
+- Create a simple and accessible health monitoring platform
+```
 ---
 
 # 🔮 Future Scope
-Integration with wearable devices
-Real-time analytics
-Advanced Machine Learning models
-Cloud database integration
-Doctor consultation support
-Mobile application deployment
+
+```text
+- Integration with wearable devices
+- Real-time analytics
+- Advanced Machine Learning models
+- Cloud database integration
+- Doctor consultation support
+- Mobile application deployment
+```
 
 ---
 
 # 📚 References
-WHO Wellness Guidelines
-IEEE Research Papers on AI Healthcare
-OpenAI Documentation
-React Documentation
-Python Documentation
 
+```text
+- WHO Wellness Guidelines
+- IEEE Research Papers on AI Healthcare
+- OpenAI Documentation
+- React Documentation
+- Python Documentation
+```
 ---
 
 # 📌 Conclusion

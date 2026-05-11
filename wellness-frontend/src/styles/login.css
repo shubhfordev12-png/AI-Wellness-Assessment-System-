@@ -1,0 +1,75 @@
+.login-container {
+  display: flex;
+  height: 100vh;
+}
+
+.signup span {
+  color: #7b2cbf;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.signup span:hover {
+  text-decoration: underline;
+}
+
+/* LEFT SIDE */
+.left-panel {
+  flex: 1;
+  background: linear-gradient(135deg, #7b2cbf, #5a189a);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.logo {
+  width: 120px;
+}
+
+/* RIGHT SIDE */
+.right-panel {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 60px;
+}
+
+.right-panel input {
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.login-btn {
+  background: #7b2cbf;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  margin-top: 15px;
+  cursor: pointer;
+}
+
+.google-btn {
+  margin-top: 10px;
+  padding: 12px;
+  border-radius: 8px;
+  background: white;
+  border: 1px solid #ccc;
+  cursor: pointer;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .login-container {
+    flex-direction: column;
+  }
+
+  .left-panel {
+    height: 40%;
+  }
+}

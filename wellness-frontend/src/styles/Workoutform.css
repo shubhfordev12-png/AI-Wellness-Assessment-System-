@@ -1,0 +1,65 @@
+.workout-form {
+  display: flex;
+  background-color: #00c6ff;
+  flex-direction: column;
+  gap: 16px;
+  color: white;
+  padding: 10px;
+}
+
+/* TITLE */
+.workout-form h2 {
+  margin-bottom: 10px;
+}
+
+/* TYPE BUTTONS */
+.type-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.type-buttons button {
+  padding: 8px 14px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  background: #2c2c3a;
+  color: white;
+  transition: 0.3s;
+}
+
+.type-buttons button:hover {
+  background: #444;
+}
+
+.type-buttons button.active {
+  background: linear-gradient(135deg, #7c3aed, #a855f7);
+}
+
+/* INPUTS */
+.workout-form input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background: #2c2c3a;
+  color: white;
+}
+
+/* SAVE BUTTON */
+.save-btn {
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.save-btn:hover {
+  transform: scale(1.05);
+}

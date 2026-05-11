@@ -1,0 +1,40 @@
+.profile-view {
+  display: flex;
+  flex-direction: column;
+  background-color: aqua;
+  gap: 12px;
+  color: #111;
+}
+
+.profile-view h2 {
+  text-align: center;
+}
+
+.profile-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.profile-item span {
+  font-weight: 500;
+}
+
+.modal-footer {
+  padding: 15px;
+  border-top: 1px solid #eee;
+  background: white;
+}
+
+.close-btn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+
+  background: #7c3aed;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}

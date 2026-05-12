@@ -136,7 +136,7 @@ AI-Wellness-Assessment-System/
 
 ```text
 Clone Repository
-git clone https://github.com/your-username/AI-Wellness-Assessment-System.git
+git clone https://github.com/tejaswamajhi/AI-Wellness-Assessment-System.git
 
 Frontend Setup:
 cd wellness-frontend
@@ -149,7 +149,7 @@ http://localhost:3000
 Backend Setup:
 cd wellness-backend
 pip install -r requirements.txt
-uvicorn main:app --reload
+uvicorn app.main:app --reload
 
 Backend runs on:
 http://127.0.0.1:8000
